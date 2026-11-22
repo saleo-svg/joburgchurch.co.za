@@ -6,7 +6,7 @@ author: "Mr. Sim"
 tags: ["pastor", "leadership", "resignation", "transition", "Sandton", "Johannesburg", "South Africa", "church", "Bible study", "pastoral", "Christian living", "shepherd"]
 heroImage: "/images/posts/jozi-young-professional.jpg"
 excerpt: "The Christian in Johannesburg whose pastor has resigned — for reasons good or bad — faces a specific kind of community grief. Here is what the Bible says about leadership transitions and how to navigate them with faith."
-status: draft
+status: published
 ---
 
 # When the Pastor Resigns: A South African Christian's Honest Guide to Leadership Transitions, Grief, and the God Who Is Still in Charge

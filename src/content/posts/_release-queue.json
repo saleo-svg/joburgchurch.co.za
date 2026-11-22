@@ -184,14 +184,15 @@
   {
     "batch": 15,
     "release_at": "2026-11-24T08:00:00+02:00",
-    "status": "pending",
+    "status": "released",
     "articles": [
       "the-bride-who-changed-her-mind",
       "the-christian-who-moved-to-south-africa",
       "the-christian-stem-student",
       "when-the-pastor-quits",
       "the-christian-going-back-to-school"
-    ]
+    ],
+    "released_at": "2026-11-22T14:21:28.415Z"
   },
   {
     "batch": 16,

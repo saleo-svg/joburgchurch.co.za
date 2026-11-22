@@ -6,7 +6,7 @@ author: "Mr. Sim"
 tags: ["wedding", "engagement", "broken", "Sandton", "Johannesburg", "South Africa", "marriage", "Bible study", "pastoral", "Christian living", "women"]
 heroImage: "/images/posts/township-bible-study.jpg"
 excerpt: "The Christian in Johannesburg who has broken the engagement — or who has had the engagement broken — faces a specific kind of grief. The dress, the venue, the deposit, the family. Here is what the Bible says about this difficult moment."
-status: draft
+status: published
 ---
 
 # When the Wedding Is Off: A South African Christian's Guide to Breaking the Engagement Without Breaking the Faith

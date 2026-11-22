@@ -6,7 +6,7 @@ author: "Mr. Sim"
 tags: ["expat", "new arrival", "moving to South Africa", "Sandton", "Johannesburg", "South Africa", "Psalm 137", "Bible study", "pastoral", "Christian living", "transition"]
 heroImage: "/images/posts/ubuntu-south-africa.jpg"
 excerpt: "The Christian who has moved to South Africa in the last year — for work, for family, for safety — is still in the adjustment phase. Here is what the Bible says about the new arrival, the strange land, and the long road of integration."
-status: draft
+status: published
 ---
 
 # When You Moved Here Last Year: A South African Christian's Guide to the Expat Who Is Still Trying to Understand the Country

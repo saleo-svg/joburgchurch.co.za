@@ -6,7 +6,7 @@ author: "Mr. Sim"
 tags: ["STEM", "science", "engineering", "student", "Sandton", "Johannesburg", "South Africa", "faith", "Bible study", "pastoral", "Christian living", "vocation"]
 heroImage: "/images/posts/heritage-day-braai.jpg"
 excerpt: "The Christian in Johannesburg studying or working in science — the engineering student, the medical student, the lab technician, the researcher — often faces a perceived conflict between faith and science. Here is what the Bible actually says about the relationship."
-status: draft
+status: published
 ---
 
 # Faith in the Laboratory: A South African Christian STEM Student's Guide to Science, Faith, and the God Who Created the Universe You Are Studying

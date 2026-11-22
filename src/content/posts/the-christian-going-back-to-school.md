@@ -6,7 +6,7 @@ author: "Mr. Sim"
 tags: ["adult learner", "back to school", "degree", "Sandton", "Johannesburg", "South Africa", "new beginning", "Bible study", "pastoral", "Christian living", "education"]
 heroImage: "/images/posts/load-shedding-candlelight.jpg"
 excerpt: "The Christian in Johannesburg who has decided to go back to school — the diploma, the degree, the new career — at forty-five faces a particular challenge. Here is what the Bible says about the late start, the new beginning, and the God who opens new doors at every age."
-status: draft
+status: published
 ---
 
 # Back to School at Forty-Five: A South African Christian's Guide to the Adult Learner Returning to Education
