@@ -6,7 +6,7 @@ author: "Mr. Sim"
 tags: ["grandparent", "discipleship", "grandchildren", "Sandton", "Johannesburg", "South Africa", "Titus 2", "Bible study", "pastoral", "Christian living", "older"]
 heroImage: "/images/posts/township-bible-study.jpg"
 excerpt: "The Christian grandparent in Johannesburg has a specific role in the spiritual formation of the grandchildren. Here is what the Bible says about the grandparent who disciples, and how to do it well in 2026."
-status: draft
+status: published
 ---
 
 # The Grandparent Who Disciples: A South African Christian's Guide to the Theology of the Grandparent in 2026

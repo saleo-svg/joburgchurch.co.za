@@ -197,13 +197,14 @@
   {
     "batch": 16,
     "release_at": "2026-11-27T08:00:00+02:00",
-    "status": "pending",
+    "status": "released",
     "articles": [
       "south-african-christian-and-the-economy",
       "the-christian-grandparent-discipling-grandchildren",
       "christian-and-the-farm",
       "the-christian-who-is-doubting",
       "the-christian-and-the-ai"
-    ]
+    ],
+    "released_at": "2026-11-25T16:59:10.392Z"
   }
 ]

@@ -6,7 +6,7 @@ author: "Mr. Sim"
 tags: ["AI", "technology", "machine learning", "Sandton", "Johannesburg", "South Africa", "ethics", "Bible study", "pastoral", "Christian living", "vocation"]
 heroImage: "/images/posts/jozi-young-professional.jpg"
 excerpt: "The Christian in Johannesburg in 2026 is living through the AI revolution. The chatbots, the image generators, the algorithms. Here is what the Bible says about the new technology, the old questions, and the God who is still God."
-status: draft
+status: published
 ---
 
 # Faith and the Machine: A South African Christian's Guide to AI, Algorithms, and the Question That Is Not New but Is Now Urgent

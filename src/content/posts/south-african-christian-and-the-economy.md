@@ -6,7 +6,7 @@ author: "Mr. Sim"
 tags: ["economy", "rand", "exchange rate", "investment", "Sandton", "Johannesburg", "South Africa", "Bible study", "pastoral", "Christian living", "stewardship"]
 heroImage: "/images/posts/multilingual-worship.jpg"
 excerpt: "The Christian in Johannesburg who watches the rand, the interest rate, the petrol price, the inflation rate is making economic decisions every day. Here is what the Bible says about the economy and the Christian's relationship to it."
-status: draft
+status: published
 ---
 
 # Reading the Rand: A South African Christian's Honest Guide to the Economy, the Exchange Rate, and the God Who Holds the Markets

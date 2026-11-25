@@ -6,7 +6,7 @@ author: "Mr. Sim"
 tags: ["farmer", "agriculture", "drought", "Free State", "Sandton", "Johannesburg", "South Africa", "Psalm 65", "Bible study", "devotional", "Christian living", "creation"]
 heroImage: "/images/posts/ubuntu-south-africa.jpg"
 excerpt: "The Christian farmer in South Africa — in Free State, in North West, in Mpumalanga — faces challenges that the city Christian rarely understands. The drought, the input costs, the load-shedding of the irrigation pump. Here is what the Bible says about the farmer and the God who sends the rain."
-status: draft
+status: published
 ---
 
 # Faith on the Farm: A South African Christian Farmer's Guide to the Drought, the Locusts, the Rand, and the God Who Sends the Rain

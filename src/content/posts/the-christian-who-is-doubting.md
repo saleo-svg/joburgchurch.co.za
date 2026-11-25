@@ -6,7 +6,7 @@ author: "Mr. Sim"
 tags: ["doubt", "questions", "deconstruction", "Sandton", "Johannesburg", "South Africa", "Thomas", "Bible study", "pastoral", "Christian living", "honest faith"]
 heroImage: "/images/posts/heritage-day-braai.jpg"
 excerpt: "The Christian in Johannesburg who is doubting — who is asking the hard questions about God, the Bible, the church — is in good company. The Bible is full of doubters. Here is what the Bible says about doubt and what to do with it."
-status: draft
+status: published
 ---
 
 # When the Faith Is Not Working: A South African Christian's Honest Guide to Doubt, Questions, and the God Who Is Not Afraid of the Honest Heart
